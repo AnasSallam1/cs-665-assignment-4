@@ -1,0 +1,6 @@
+edu/bu/met/cs665/Main.class
+edu/bu/met/cs665/models/Customer.class
+edu/bu/met/cs665/adapter/CustomerAdapter.class
+edu/bu/met/cs665/legacy/LegacyUsbSystem.class
+edu/bu/met/cs665/interfaces/CustomerDataViaUsb.class
+edu/bu/met/cs665/interfaces/CustomerDataViaHttps.class
